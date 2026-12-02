@@ -376,7 +376,8 @@ without Home Assistant.
 
 ## License and credits
 
-See [LICENSE](LICENSE). Thanks to
-[mf76130](https://github.com/mf76130/ha-poollab-local) for the original work, and to
+Released under the [MIT License](LICENSE). The original version was written by
+[mf76130](https://github.com/mf76130/ha-poollab-local), who agreed to this license. Thanks to
+mf76130 for that work, and to
 [kenavn](https://github.com/kenavn/esphome-poollab) for a readable transcription of the
 protocol documentation.

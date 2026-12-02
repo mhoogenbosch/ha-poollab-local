@@ -5,6 +5,12 @@ All notable changes to this fork are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions
 track upstream with an `-mh.N` suffix for fork releases.
 
+## [Unreleased]
+
+### Added
+- **MIT license.** The repository had no license file, although the README linked to one.
+  The code is now MIT-licensed, with the agreement of mf76130, who wrote the original version.
+
 ## [2.4.2-mh.1] - 2026-11-13
 
 ### Fixed
