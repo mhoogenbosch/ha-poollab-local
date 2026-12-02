@@ -2,10 +2,11 @@
 
 All notable changes to this fork are documented here.
 
-The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions
-track upstream with an `-mh.N` suffix for fork releases.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Up to
+2.4.2-mh.1, versions carried an `-mh.N` suffix for fork releases; from 2.4.3 on they are
+plain version numbers.
 
-## [Unreleased]
+## [2.4.3] - 2026-12-02
 
 ### Added
 - **MIT license.** The repository had no license file, although the README linked to one.
@@ -15,6 +16,8 @@ track upstream with an `-mh.N` suffix for fork releases.
 - **mf76130 is no longer a code owner**, and the README and CHANGELOG no longer link to the
   original repository, which has not changed since June 2026. mf76130 remains credited in
   the README and the license.
+- **Plain version numbers.** The `-mh.N` suffix is gone. Home Assistant offers 2.4.3 as a
+  normal update after 2.4.2-mh.1.
 
 ## [2.4.2-mh.1] - 2026-11-13
 
@@ -296,6 +299,7 @@ on hardware.
   chlorine outdoor pool; upstream carried the values of one specific pool.
 - Battery sensor marked as diagnostic.
 
+[2.4.3]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.3
 [2.4.2-mh.1]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.2-mh.1
 [2.4.1-mh.1]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.1-mh.1
 [2.4.0-mh.1]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.0-mh.1
