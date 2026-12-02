@@ -6,6 +6,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Up 
 2.4.2-mh.1, versions carried an `-mh.N` suffix for fork releases; from 2.4.3 on they are
 plain version numbers.
 
+## [Unreleased]
+
+### Added
+- **Category in the manifest** (`water.pools_spas`), so the Home Assistant Marketplace can
+  place the integration under *Water → Pools & spas*.
+- **HACS and hassfest validation** run on every pull request, on pushes to main and weekly.
+
+### Fixed
+- **`manifest.json` keys in the order hassfest requires** (`domain`, `name`, then
+  alphabetical). `bluetooth` sat at the end, which made hassfest fail.
+
 ## [2.4.3] - 2026-12-02
 
 ### Added

@@ -1,6 +1,17 @@
 {
   "domain": "poollab_local",
   "name": "PoolLab Local",
+  "bluetooth": [
+    {
+      "service_uuid": "a7ee04a9-507b-4910-a528-b619d5501924"
+    },
+    {
+      "local_name": "PoolLab*"
+    }
+  ],
+  "categories": [
+    "water.pools_spas"
+  ],
   "codeowners": [
     "@mhoogenbosch"
   ],
@@ -14,13 +25,5 @@
   "requirements": [
     "bleak-retry-connector>=3.0.0"
   ],
-  "version": "2.4.3",
-  "bluetooth": [
-    {
-      "service_uuid": "a7ee04a9-507b-4910-a528-b619d5501924"
-    },
-    {
-      "local_name": "PoolLab*"
-    }
-  ]
+  "version": "2.4.3"
 }
