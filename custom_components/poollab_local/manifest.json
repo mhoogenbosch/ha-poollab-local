@@ -2,8 +2,7 @@
   "domain": "poollab_local",
   "name": "PoolLab Local",
   "codeowners": [
-    "@mhoogenbosch",
-    "@mf76130"
+    "@mhoogenbosch"
   ],
   "config_flow": true,
   "dependencies": [

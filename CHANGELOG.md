@@ -11,6 +11,11 @@ track upstream with an `-mh.N` suffix for fork releases.
 - **MIT license.** The repository had no license file, although the README linked to one.
   The code is now MIT-licensed, with the agreement of mf76130, who wrote the original version.
 
+### Changed
+- **mf76130 is no longer a code owner**, and the README and CHANGELOG no longer link to the
+  original repository, which has not changed since June 2026. mf76130 remains credited in
+  the README and the license.
+
 ## [2.4.2-mh.1] - 2026-11-13
 
 ### Fixed
@@ -263,9 +268,8 @@ read takes 1.4–2.8 seconds over an ESPHome Bluetooth proxy.
 
 ## [0.5.0-mh.1] - 2026-08-01
 
-First release of this fork, split from
-[mf76130/ha-poollab-local](https://github.com/mf76130/ha-poollab-local) v0.4.1, which was
-explicitly untested on hardware.
+First release of this fork, split from mf76130's version 0.4.1, which was explicitly untested
+on hardware.
 
 ### Fixed
 - **pH sensors logged a warning on every start.** They combined `device_class: ph` with
