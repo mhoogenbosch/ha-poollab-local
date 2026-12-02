@@ -6,7 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Up 
 2.4.2-mh.1, versions carried an `-mh.N` suffix for fork releases; from 2.4.3 on they are
 plain version numbers.
 
-## [Unreleased]
+## [2.4.4] - 2026-12-02
+
+No changes to how the integration works.
 
 ### Added
 - **Category in the manifest** (`water.pools_spas`), so the Home Assistant Marketplace can
@@ -310,6 +312,7 @@ on hardware.
   chlorine outdoor pool; upstream carried the values of one specific pool.
 - Battery sensor marked as diagnostic.
 
+[2.4.4]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.4
 [2.4.3]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.3
 [2.4.2-mh.1]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.2-mh.1
 [2.4.1-mh.1]: https://github.com/mhoogenbosch/ha-poollab-local/releases/tag/v2.4.1-mh.1
