@@ -26,9 +26,6 @@ No changes to how the integration works.
   The code is now MIT-licensed, with the agreement of mf76130, who wrote the original version.
 
 ### Changed
-- **mf76130 is no longer a code owner**, and the README and CHANGELOG no longer link to the
-  original repository, which has not changed since June 2026. mf76130 remains credited in
-  the README and the license.
 - **Plain version numbers.** The `-mh.N` suffix is gone. Home Assistant offers 2.4.3 as a
   normal update after 2.4.2-mh.1.
 
