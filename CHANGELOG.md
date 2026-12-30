@@ -9,6 +9,7 @@ plain version numbers.
 ## [Unreleased]
 
 ### Changed
+- **The README installs from the Marketplace**, which replaces HACS since Home Assistant 2026.11.
 - **The README and this changelog link to mf76130's original repository again**, with the note
   at the top of the README that this is a fork of its version 0.4.1.
 
