@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HACS-custom%20repository-41BDF5?style=flat-square" alt="HACS custom repository">
+  <img src="https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5?style=flat-square" alt="Marketplace custom repository">
   <img src="https://img.shields.io/badge/Home%20Assistant-2024.6%2B-41BDF5?style=flat-square" alt="Home Assistant 2024.6+">
   <img src="https://img.shields.io/badge/connection-100%25%20local-16A34A?style=flat-square" alt="100% local">
   <img src="https://img.shields.io/badge/device-PoolLab%201.0-0EA5E9?style=flat-square" alt="PoolLab 1.0">
@@ -62,11 +62,11 @@ version 2), so no reverse engineering is involved.
 
 ## Installation
 
-### Via HACS (recommended)
+### From the Marketplace (recommended)
 
-1. HACS → three-dot menu → **Custom repositories**
-2. Repository `https://github.com/mhoogenbosch/ha-poollab-local`, category **Integration**
-3. Search for **PoolLab Local** and click **Download**
+1. Settings → Marketplace → **Add from link** (upper right). The Marketplace asks you to connect GitHub for this.
+2. Enter `https://github.com/mhoogenbosch/ha-poollab-local` and select **Add**
+3. Open **PoolLab Local** and install it
 4. **Restart Home Assistant** (required for new integrations)
 5. Switch the PoolLab on within range of a proxy → it shows up under
    **Settings → Devices & Services** as a discovered device. Confirming is all it takes;
@@ -74,6 +74,9 @@ version 2), so no reverse engineering is involved.
 
 If it does not appear on its own, use **Add integration → PoolLab Local** and pick the
 device from the list.
+
+The [Marketplace](https://www.home-assistant.io/integrations/marketplace/) is part of Home Assistant since 2026.11 and replaces HACS. On an
+older version: HACS → ⋮ → Custom repositories, with the same address as *Integration*.
 
 ### Manual
 
