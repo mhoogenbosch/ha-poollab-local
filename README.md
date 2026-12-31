@@ -379,9 +379,14 @@ without Home Assistant.
 
 ## License and credits
 
-Released under the [MIT License](LICENSE). Version 0.4.1, the starting point of this
-integration, was written by [mf76130](https://github.com/mf76130/ha-poollab-local), who agreed
-to this license. Thanks to mf76130 for that
-work, and to
+The changes and additions made in this fork are released under the [MIT License](LICENSE).
+
+Version 0.4.1, the starting point of this integration, was written by
+[mf76130](https://github.com/mf76130/ha-poollab-local). That code has no license, and part of it
+is still in here. It is **not** covered by the MIT License: permission has been
+[requested](https://github.com/mf76130/ha-poollab-local/pull/1) and is still open. Earlier versions
+of this README said that mf76130 had agreed; that was a mistake.
+
+Thanks to mf76130 for the original work, and to
 [kenavn](https://github.com/kenavn/esphome-poollab) for a readable transcription of the
 protocol documentation.
