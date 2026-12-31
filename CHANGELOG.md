@@ -9,10 +9,9 @@ plain version numbers.
 ## [Unreleased]
 
 ### Fixed
-- **The license information was wrong.** The README, the 2.4.3 notes and the `LICENSE` said that
-  mf76130 had agreed to the MIT license for the original code. There was no such agreement. The
-  MIT license covers only the changes made in this fork; permission for the original code has been
-  [requested](https://github.com/mf76130/ha-poollab-local/pull/1) and is still open.
+- **The license information.** The MIT license covers only the changes made in this fork, not the
+  original code by mf76130, which has no license. Permission for that code has been
+  [requested](https://github.com/mf76130/ha-poollab-local/pull/1); there has been no reply.
 
 ### Changed
 - **The README installs from the Marketplace**, which replaces HACS since Home Assistant 2026.11.
@@ -36,8 +35,7 @@ No changes to how the integration works.
 
 ### Added
 - **MIT license.** The repository had no license file, although the README linked to one.
-  *Correction (2026-12-31): this said that mf76130, who wrote the original version, had agreed.
-  That was a mistake. The MIT license covers only the changes made in this fork.*
+  It covers only the changes made in this fork, not the original code by mf76130.
 
 ### Changed
 - **Plain version numbers.** The `-mh.N` suffix is gone. Home Assistant offers 2.4.3 as a
