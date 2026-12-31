@@ -1,6 +1,12 @@
+This license covers only the changes and additions made in this fork by
+Martijn Hoogenbosch. It does not cover the original code (version 0.4.1) by
+mf76130, https://github.com/mf76130/ha-poollab-local, which has no license and
+of which parts remain in this repository.
+
+---
+
 MIT License
 
-Copyright (c) 2026 mf76130
 Copyright (c) 2026 Martijn Hoogenbosch
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
