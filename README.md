@@ -9,6 +9,12 @@
   <img src="https://img.shields.io/badge/device-PoolLab%201.0-0EA5E9?style=flat-square" alt="PoolLab 1.0">
 </p>
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues in
+> **[mhoogenbosch/ha-poollab](https://github.com/mhoogenbosch/ha-poollab)**, a new implementation written from scratch.
+> Follow [Moving from ha-poollab-local](https://github.com/mhoogenbosch/ha-poollab#moving): it cannot be installed
+> over this version.
+
 Reads the **PoolLab 1.0** water tester by Water-i.d. directly over Bluetooth LE and
 exposes every measured parameter as a sensor in Home Assistant. No cloud, no account,
 no app that has to sync first.
